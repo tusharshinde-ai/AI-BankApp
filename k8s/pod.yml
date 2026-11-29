@@ -1,0 +1,13 @@
+kind: Pod
+apiVersion: v1
+
+metadata:
+  name: bankapp
+  namespace: bankapp
+
+spec:
+  containers:
+  - name: bankapp
+    image: tushar645/ai-bankapp-devops-bankapp:latest
+    ports:
+    - containerPort: 80
